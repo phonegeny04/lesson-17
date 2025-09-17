@@ -1,0 +1,57 @@
+/* Стилі для контейнера форми */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* Робить форму вертикально центрованою на сторінці */
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Стилі для самої форми */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Стилі для мітки (label) */
+label {
+  font-size: 1.1rem;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Стилі для поля введення (input) */
+input[type="text"] {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Стилі при фокусі на полі введення */
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+  outline: none; /* Видаляє стандартне підсвічування браузера */
+}
+
+/* Стилі для параграфа з текстом */
+p {
+  margin-top: 0;
+  font-size: 1rem;
+  color: #777;
+  text-align: center;
+}

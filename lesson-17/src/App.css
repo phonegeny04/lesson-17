@@ -1,0 +1,102 @@
+/* Styles for the main container that wraps all the forms */
+.forms-container {
+  display: flex;
+  flex-direction: row; 
+  flex-wrap: wrap; 
+  justify-content: space-around; 
+  align-items: center; 
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #eef1f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Class for the individual form wrappers to control spacing */
+.form-wrapper {
+  margin: 15px; /* Provides space between the forms */
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 350px;
+  box-sizing: border-box;
+}
+
+/* General styles for the forms themselves */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Стилі для заголовків-параграфів */
+form p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-top: 0;
+}
+
+/* Стилі для міток (label) */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Стилі для полів введення та вибору (input, select) */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="numberq"],
+select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Стилі для полів при фокусі */
+input:focus,
+select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+/* Стилі для кнопок */
+button[type="submit"] {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* Специфічні стилі для чекбокса, щоб вирівняти його з текстом */
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+label:has(input[type="checkbox"]) {
+  flex-direction: row;
+  align-items: center;
+}
